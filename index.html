@@ -1,0 +1,325 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f7f5ff">
+    <title>DNA Simulator</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/app.js" defer></script>
+</head>
+
+<body>
+    <aside class="sidebar">
+        <a class="brand" href="#" data-page="inicio">
+            <span class="brand-icon">D</span>
+            <span>DNA <span class="brand-light">Simulator</span>
+                <small>LABORATÓRIO GENÉTICO</small>
+            </span>
+        </a>
+
+        <p class="nav-label">MENU PRINCIPAL</p>
+        <nav class="navigation">
+            <button class="nav-item active" data-page="inicio"><span>⌂</span> Início</button>
+            <button class="nav-item" data-page="editor"><span>⌘</span> Editor de DNA</button>
+            <button class="nav-item" data-page="caracteristicas"><span>◈</span> Características</button>
+            <button class="nav-item" data-page="organismos"><span>♧</span> Organismos</button>
+            <button class="nav-item" data-page="comparador"><span>⇄</span> Comparador genético</button>
+            <button class="nav-item" data-page="sobre"><span>ⓘ</span> Sobre o projeto</button>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="status-dot"></div>
+            <div><strong>Laboratório ativo</strong><small>Simulação local</small></div>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <header class="topbar">
+            <div>
+                <p class="eyebrow" id="breadcrumb">LABORATÓRIO / VISÃO GERAL</p>
+                <h1 id="page-title">Bem-vindo ao DNA Simulator</h1>
+            </div>
+            <div class="topbar-right">
+                <span class="live-pill"><span></span> Sistema ativo</span>
+                <div class="user-avatar">DS</div>
+            </div>
+        </header>
+
+        <section class="page active" id="page-inicio">
+            <div class="hero">
+                <div class="hero-copy">
+                    <span class="eyebrow hero-eyebrow">EXPERIMENTE A GENÉTICA</span>
+                    <h2>Pequenas mudanças.<br><span>Novas possibilidades.</span></h2>
+                    <p>Explore o DNA, modifique bases nitrogenadas e observe como as alterações podem influenciar as
+                        características de um organismo.</p>
+                    <button class="primary-button" data-page="editor">Abrir editor de DNA <span>→</span></button>
+                </div>
+                <div class="hero-art" aria-label="Ilustração de DNA">
+                    <div class="hero-orbit orbit-one"></div>
+                    <div class="hero-orbit orbit-two"></div>
+                    <svg class="hero-dna" viewBox="0 0 180 270" role="img" aria-label="Dupla hélice de DNA">
+                        <path d="M40 10 C150 50 30 90 140 130 S30 210 140 260" fill="none" stroke="#8b7cf6"
+                            stroke-width="7" stroke-linecap="round" />
+                        <path d="M140 10 C30 50 150 90 40 130 S150 210 40 260" fill="none" stroke="#d6a4ef"
+                            stroke-width="7" stroke-linecap="round" />
+                        <g stroke="#a6a0d9" stroke-width="3">
+                            <path d="M55 25 L125 25" />
+                            <path d="M77 48 L103 48" />
+                            <path d="M54 75 L126 75" />
+                            <path d="M76 100 L104 100" />
+                            <path d="M55 130 L125 130" />
+                            <path d="M76 158 L104 158" />
+                            <path d="M53 184 L127 184" />
+                            <path d="M75 210 L105 210" />
+                            <path d="M55 240 L125 240" />
+                        </g>
+                        <g fill="#fff" font-size="10" font-weight="bold" text-anchor="middle">
+                            <text x="90" y="28">A—T</text><text x="90" y="78">C—G</text>
+                            <text x="90" y="133">T—A</text><text x="90" y="187">G—C</text>
+                            <text x="90" y="243">A—T</text>
+                        </g>
+                    </svg>
+                    <span class="floating-chip chip-one">A · T</span>
+                    <span class="floating-chip chip-two">C · G</span>
+                    <span class="floating-chip chip-three">DNA</span>
+                </div>
+            </div>
+
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">EXPLORE</p>
+                    <h2>Seu laboratório</h2>
+                    <p class="muted">Escolha uma ferramenta para começar.</p>
+                </div>
+            </div>
+
+            <div class="feature-grid">
+                <button class="feature-card" data-page="editor">
+                    <span class="feature-icon purple">⌘</span><span class="feature-title">Editor de DNA</span>
+                    <span class="feature-description">Edite as bases e veja as mudanças em tempo real.</span>
+                    <span class="feature-link">Explorar editor →</span>
+                </button>
+                <button class="feature-card" data-page="caracteristicas">
+                    <span class="feature-icon pink">◈</span><span class="feature-title">Características</span>
+                    <span class="feature-description">Investigue traços associados à sequência simulada.</span>
+                    <span class="feature-link">Ver características →</span>
+                </button>
+                <button class="feature-card" data-page="organismos">
+                    <span class="feature-icon green">♧</span><span class="feature-title">Organismos</span>
+                    <span class="feature-description">Troque a espécie e explore outros perfis genéticos.</span>
+                    <span class="feature-link">Explorar organismos →</span>
+                </button>
+                <button class="feature-card" data-page="comparador">
+                    <span class="feature-icon orange">⇄</span><span class="feature-title">Comparador</span>
+                    <span class="feature-description">Compare a sequência atual com a original.</span>
+                    <span class="feature-link">Comparar DNA →</span>
+                </button>
+            </div>
+
+            <div class="notice">
+                <span class="notice-icon">i</span>
+                <div><strong>Importante sobre a simulação</strong>
+                    <p>Os efeitos visuais e as características são regras didáticas criadas para o projeto. Não
+                        representam um modelo biológico capaz de prever fenótipos reais.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="page" id="page-editor">
+            <div class="page-intro">
+                <div>
+                    <h2>Editor genético</h2>
+                    <p>Selecione uma posição na sequência e escolha uma base para realizar uma mutação.</p>
+                </div>
+                <button class="secondary-button" id="reset-dna">↺ Restaurar DNA</button>
+            </div>
+
+            <div class="editor-layout">
+                <section class="panel dna-panel">
+                    <div class="panel-header">
+                        <div><span class="eyebrow">SEQUÊNCIA NUCLEOTÍDICA</span>
+                            <h3>Estrutura do DNA</h3>
+                        </div>
+                        <span class="count-pill" id="sequence-count">12 pares</span>
+                    </div>
+                    <div class="legend">
+                        <span><i class="legend-a"></i> Adenina (A)</span>
+                        <span><i class="legend-t"></i> Timina (T)</span>
+                        <span><i class="legend-c"></i> Citosina (C)</span>
+                        <span><i class="legend-g"></i> Guanina (G)</span>
+                    </div>
+
+                    <div class="dna-scroll">
+                        <div class="dna-diagram" id="dna-diagram"></div>
+                    </div>
+                    <div class="selected-info" id="selected-info">Selecione uma base no DNA para editar.</div>
+
+                    <div class="mutation-box">
+                        <div><strong>Substituir base selecionada</strong>
+                            <p>O avatar será atualizado automaticamente.</p>
+                        </div>
+                        <div class="base-picker">
+                            <button class="base-button base-A" data-mutate="A">A</button>
+                            <button class="base-button base-T" data-mutate="T">T</button>
+                            <button class="base-button base-C" data-mutate="C">C</button>
+                            <button class="base-button base-G" data-mutate="G">G</button>
+                        </div>
+
+                        <div class="add-base-row">
+                            <label for="new-base">Adicionar uma base nitrogenada ao final do DNA</label>
+                            <select id="new-base">
+                                <option value="A">A — Adenina</option>
+                                <option value="T">T — Timina</option>
+                                <option value="C">C — Citosina</option>
+                                <option value="G">G — Guanina</option>
+                            </select>
+                            <button type="button" class="secondary-button" id="add-base">+ Adicionar base</button>
+                        </div>
+                    </div>
+
+                    <div class="sequence-footer">
+                        <span>Sequência codificante simulada</span>
+                        <code id="sequence-text"></code>
+                    </div>
+                </section>
+
+                <section class="panel avatar-panel">
+                    <div class="panel-header">
+                        <div><span class="eyebrow">VISUALIZAÇÃO EM TEMPO REAL</span>
+                            <h3 id="editor-avatar-title">Organismo atual</h3>
+                        </div>
+                        <span class="live-pill"><span></span> Ao vivo</span>
+                    </div>
+                    <div class="avatar-stage" id="editor-avatar-stage"></div>
+                    <div class="avatar-caption">
+                        <strong id="editor-avatar-caption">Humano</strong>
+                        <p id="avatar-description">Visualização das características simuladas.</p>
+                    </div>
+                    <div class="metric-grid">
+                        <div class="metric-card"><span>Pares de bases</span><strong id="metric-total">12</strong></div>
+                        <div class="metric-card"><span>Conteúdo GC</span><strong id="metric-gc">50%</strong></div>
+                        <div class="metric-card"><span>Mutações</span><strong id="metric-mutations">0</strong></div>
+                    </div>
+                </section>
+            </div>
+        </section>
+
+        <section class="page" id="page-caracteristicas">
+            <div class="page-intro">
+                <div>
+                    <h2>Características do organismo</h2>
+                    <p>Veja como as regras visuais da simulação reagem à sequência atual.</p>
+                </div>
+                <button class="secondary-button" data-page="editor">Editar DNA →</button>
+            </div>
+            <div class="traits-layout">
+                <div class="panel traits-avatar-panel">
+                    <div class="panel-header">
+                        <div><span class="eyebrow">ORGANISMO ATUAL</span>
+                            <h3 id="traits-organism-title">Humano</h3>
+                        </div>
+                    </div>
+                    <div class="traits-avatar-stage" id="traits-avatar-stage"></div>
+                    <p class="muted centered" id="traits-summary"></p>
+                </div>
+                <div class="panel">
+                    <div class="panel-header">
+                        <div><span class="eyebrow">PERFIL SIMULADO</span>
+                            <h3>Características visuais</h3>
+                        </div>
+                    </div>
+                    <div class="trait-list" id="trait-list"></div>
+                </div>
+            </div>
+            <div class="notice">
+                <span class="notice-icon">i</span>
+                <div><strong>Modelo educativo</strong>
+                    <p>Os traços são determinados por regras artificiais desta demonstração. Características reais
+                        dependem de múltiplos genes, ambiente e outros fatores.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="page" id="page-organismos">
+            <div class="page-intro">
+                <div>
+                    <h2>Biblioteca de organismos</h2>
+                    <p>Escolha uma espécie para carregar um perfil de DNA de demonstração.</p>
+                </div>
+            </div>
+            <div class="organism-toolbar">
+                <input id="organism-search" type="search" placeholder="Pesquisar organismo...">
+                <span class="count-pill" id="organism-count">8 organismos</span>
+            </div>
+            <div class="organism-grid" id="organism-grid"></div>
+            <div class="panel selected-organism-panel" id="selected-organism">
+                <div><span class="eyebrow">ORGANISMO SELECIONADO</span>
+                    <h3 id="selected-organism-name">Humano</h3>
+                    <p class="muted" id="selected-organism-description"></p>
+                </div>
+                <button class="primary-button" data-page="editor">Editar DNA deste organismo →</button>
+            </div>
+        </section>
+
+        <section class="page" id="page-comparador">
+            <div class="page-intro">
+                <div>
+                    <h2>Comparador genético</h2>
+                    <p>Compare o DNA atual com a sequência original carregada para o organismo.</p>
+                </div>
+                <button class="secondary-button" id="save-reference">Definir atual como referência</button>
+            </div>
+            <div class="comparison-summary">
+                <div class="panel compare-stat"><span class="eyebrow">IDENTIDADE DA SEQUÊNCIA</span><strong
+                        id="similarity-value">100%</strong>
+                    <p>Similaridade entre as sequências</p>
+                    <div class="progress-track">
+                        <div id="similarity-bar"></div>
+                    </div>
+                </div>
+                <div class="panel compare-stat"><span class="eyebrow">ALTERAÇÕES</span><strong
+                        id="difference-value">0</strong>
+                    <p>Posições diferentes da referência</p>
+                </div>
+            </div>
+            <div class="panel">
+                <div class="panel-header">
+                    <div><span class="eyebrow">ANÁLISE DE POSIÇÕES</span>
+                        <h3>Comparação base a base</h3>
+                    </div>
+                </div>
+                <div class="comparison-list" id="comparison-list"></div>
+            </div>
+        </section>
+
+        <section class="page" id="page-sobre">
+            <div class="panel about-panel">
+                <span class="feature-icon purple">D</span>
+                <h2>Sobre o DNA Simulator</h2>
+                <p>O DNA Simulator é um simulador educativo para explorar conceitos básicos de DNA, bases nitrogenadas,
+                    mutações e diversidade entre organismos.</p>
+                <h3>Como utilizar</h3>
+                <ol>
+                    <li>Acesse a biblioteca de organismos.</li>
+                    <li>Escolha o organismo que deseja explorar.</li>
+                    <li>Abra o editor e selecione uma base no desenho do DNA.</li>
+                    <li>Clique em A, T, C ou G para substituir a base, ou adicione uma nova base ao final.</li>
+                    <li>Observe o avatar e o perfil visual atualizados em tempo real.</li>
+                </ol>
+                <div class="notice"><span class="notice-icon">i</span>
+                    <div><strong>Limites científicos</strong>
+                        <p>Este projeto não utiliza dados genéticos reais nem prevê mutações biológicas. As relações
+                            entre sequência e aparência são fictícias.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">DNA Simulator · Simulador educativo de DNA <span>Projeto de aprendizagem</span></footer>
+    </main>
+</body>
+
+</html>
